@@ -1,1 +1,1 @@
-# -liga-sc
+# liga-sc
